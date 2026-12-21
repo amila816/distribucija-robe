@@ -1,0 +1,14 @@
+[
+    {"id": "K1", "tip": 1, "polazak": 300, "ruta": [0, 7, 6, 19, 14, 0]},
+    {"id": "K2", "tip": 1, "polazak": 300, "ruta": [0, 4, 5, 0]},
+    {"id": "K3", "tip": 1, "polazak": 300, "ruta": [0, 13, 15, 0]},
+
+    {"id": "M1", "tip": 2, "polazak": 300, "ruta": [0, 3, 2, 0]},
+    {"id": "M2", "tip": 2, "polazak": 300, "ruta": [0, 16, 20, 0]},
+    {"id": "M3", "tip": 2, "polazak": 300, "ruta": [0, 24, 0]},
+    {"id": "M4", "tip": 2, "polazak": 300, "ruta": [0, 9, 25, 0]},
+    {"id": "M5", "tip": 2, "polazak": 300, "ruta": [0, 10, 0]},
+
+    {"id": "V1", "tip": 3, "polazak": 300, "ruta": [0, 17, 21, 1, 22, 18, 0]},
+    {"id": "V2", "tip": 3, "polazak": 300, "ruta": [0, 8, 23, 11, 12, 0]}
+]

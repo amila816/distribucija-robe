@@ -1,82 +1,125 @@
-import csv
-import requests
+#ovdje imamo ucitane sve podatke koji opisuju jednu instancu problema
+#dakle, lokacije, matrice udaljenosti i vremena, flota i marketi
+
 import json
+import csv
 
+#ucitavanje geografskih lokacija
 lokacije = []
-
 with open("podaci/lokacije.csv", "r", encoding="utf-8-sig") as fajl:
     citac = csv.DictReader(fajl)
 
     for lokacija in citac:
-        if lokacija["lat"] and lokacija["lng"]:
+        if (lokacija["lat"] and lokacija["lng"]) :
             lokacija["ID"] = int(lokacija["ID"])
             lokacija["lat"] = float(lokacija["lat"])
             lokacija["lng"] = float(lokacija["lng"])
 
             lokacije.append(lokacija)
 
-#pravimo string svih koordinata za OSRM
-koordinate = ""
-for market in lokacije:
-    koordinate += str(market["lng"]) + "," + str(market["lat"]) + ";"
-koordinate = koordinate[:-1]
 
-#sad saljemo zahtjev OSRM serveru
-url = f"https://router.project-osrm.org/table/v1/driving/{koordinate}?annotations=distance,duration"
+#ucitavanje matrica
+with open("podaci/matrica_udaljenosti_mala.json", "r", encoding="utf-8") as fajl:
+    matrica_udaljenosti = json.load(fajl)
 
-response = requests.get(url, timeout=60)
-response.raise_for_status()
-podaci = response.json()
-
-#provjerava http status odgovora, ali ne provjerava direktro sadrzaj OSRM odgovora
-if podaci["code"] != "Ok":
-    raise RuntimeError("OSRM nije uspješno izračunao matrice.")
+with open("podaci/matrica_vremena_mala.json", "r", encoding="utf-8") as fajl:
+    matrica_vremena = json.load(fajl)
 
 
-#izdvajanje matrica
-matrica_udaljenosti = podaci["distances"]
-matrica_vremena = podaci["durations"]
+#ucitavanje dva fajla marketi.json i flota.json
+with open("podaci/marketi.json", "r", encoding="utf-8") as fajl:
+    marketi = json.load(fajl)
+
+with open("podaci/flota.json", "r", encoding="utf-8") as fajl:
+    flota = json.load(fajl)
+
+#definisimo i radno vrijeme distributivnog centra
+dc_otvaranje = 300
+dc_zatvaranje = 1260
 
 
 
-#provjera ispravnosti matrica
+
+#PROVJERE!!
+#provjera redoslijeda id-jeva lokacija
+for i in range(len(lokacije)):
+    if (lokacije[i]["ID"] != i):
+        raise ValueError("neispravan redoslijed lokacija.")
+
+#provjera jesul svi marketi iz marketi.json prisutni u lokacije.csv
+#i jesul im id-jevi jedinstveni
+    #set() - to je struktura podataka koja ne dozvoljava duplikate - slicno kao set kod cpp
+id_marketa = []
+for market in marketi:
+    id_marketa.append(market["id"])
+
+     #provjera duplikata
+if (len(id_marketa) != len(set(id_marketa))):
+    raise ValueError("postoje duplikati ID-jeva marketa.")
+
+    #provjera jel se podudaraju idjevi
+if (set(id_marketa) != set(range(1, len(lokacije)))):
+    raise ValueError("ID-jevi marketa i lokacija se ne podudaraju.")
+
+
+
+#provjera dimenzija matrica
 n = len(lokacije)
-
 if (len(matrica_udaljenosti) != n or len(matrica_vremena) != n):
-    raise ValueError("neispravan broj redova matrica.")
+    raise ValueError("Neispravan broj redova matrica.")
 
 for i in range(n):
     if (len(matrica_udaljenosti[i]) != n or len(matrica_vremena[i]) != n):
         raise ValueError("Neispravan broj kolona matrica.")
 
 
-for i in range(n):
-    for j in range(n):
 
-        # Provjera nedostajucih vrijednosti
-        if (matrica_vremena[i][j] is None or matrica_udaljenosti[i][j] is None):
-            raise ValueError(f"Ruta od {i} do {j} nije dostupna.")
+#provjera podataka o floti - jesul kapaciteti pozitivni, troskovi nenegativni
+#i jel broj raspolozivih vozila validan
+tipovi_vozila = []
+for vozilo in flota:
+    if (vozilo["kapacitet"] <= 0):
+        raise ValueError("Neispravan kapacitet vozila.")
+    if (vozilo["fiksni_trosak"] < 0 or vozilo["trosak_po_km"] < 0):
+        raise ValueError("Neispravan trosak vozila.")
+    if (vozilo["broj"] < 0 or not isinstance(vozilo["broj"], int)):
+        raise ValueError("Neispravan broj vozila.")
 
-        # Provjera vrijednosti na glavnoj dijagonali
-        if i == j:
-            if (matrica_vremena[i][j] != 0 or matrica_udaljenosti[i][j] != 0):
-                raise ValueError("Neispravna vrijednost na dijagonali.")
+    tipovi_vozila.append(vozilo["tip"])
 
-        # Provjera vrijednosti izvan glavne dijagonale
-        else:
-            if (matrica_vremena[i][j] <= 0 or matrica_udaljenosti[i][j] <= 0):
-                raise ValueError(f"Neispravna vrijednost na poziciji [{i}][{j}].")
-
-        # Konverzija u kilometre i minute
-        matrica_udaljenosti[i][j] /= 1000
-        matrica_vremena[i][j] /= 60
+if (len(tipovi_vozila) != len(set(tipovi_vozila))):
+    raise ValueError("Postoje duplikati tipova vozila.")
 
 
 
-# CUVANJE MATRICA
+#provjera podataka o marketima - kolicina robe, vremenski prozor, vrijeme istovara, dozvoljene tipove vozila
+for market in marketi:
+    if (market["kolicina"] <= 0):
+        raise ValueError("Neispravna kolicina robe.")
+    if (market["istovar"] <= 0):
+        raise ValueError("Neispravno vrijeme istovara.")
+    if not (dc_otvaranje <= market["prozor_od"] < market["prozor_do"] <= dc_zatvaranje):
+        raise ValueError("Neispravan vremenski prozor.")
+    if (len(market["dozvoljena_vozila"]) == 0):
+        raise ValueError("Market nema dozvoljenih vozila.")
+    
+    for tip in market["dozvoljena_vozila"]:
+        if (tip not in tipovi_vozila):
+            raise ValueError("Nepostojeci tip vozila.")
 
-with open("podaci/matrica_udaljenosti_mala.json", "w", encoding="utf-8") as fajl:
-    json.dump(matrica_udaljenosti, fajl, indent=4)
+#provjera mozel svaki market primiti svu robu odjednom
+#za svaki market idemo kroz sve tipove vozila i trazimo bar jedan koji ima pristup tom marketu, ima dovoljan kapacitet, raspoloziv je u floti.
+#ako takvo vozilo ne postoji, instanca sigurno nema dopustivo rjesenje
+for market in marketi:
+    postoji_vozilo = False
+    for vozilo in flota:
+        if (vozilo["tip"] in market["dozvoljena_vozila"] and vozilo["kapacitet"] >= market["kolicina"] and vozilo["broj"] > 0):
+            postoji_vozilo = True
+            break
 
-with open("podaci/matrica_vremena_mala.json", "w", encoding="utf-8") as fajl:
-    json.dump(matrica_vremena, fajl, indent=4)
+    if not postoji_vozilo:
+        raise ValueError( f"Market {market['id']} nema odgovarajuce vozilo.")
+
+
+
+print("Validacija ulaznih podataka uspjesna.")
