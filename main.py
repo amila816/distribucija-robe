@@ -1,0 +1,73 @@
+import json
+import random
+from instance import (marketi, flota, matrica_udaljenosti, matrica_vremena, dc_otvaranje, dc_zatvaranje)
+from model import ukupni_trosak, dopustivo_rjesenje
+from tabu import tabu_search
+from simulirano_taljenje import simulirano_taljenje
+
+
+#ucitavanje pocetnog rjesenja
+with open("podaci/pocetno_rjesenje_mala.json", "r", encoding="utf-8") as fajl:
+    pocetno_rjesenje = json.load(fajl)
+
+#trosak pocetnog rjesenja
+pocetni_trosak = ukupni_trosak(
+    pocetno_rjesenje, flota, matrica_udaljenosti
+)
+
+#ponovljivost rezultata
+random.seed(42)
+
+#pokretanje tabu seracha
+najbolje, najbolji_trosak, historija_trenutnog, historija_najboljeg = tabu_search(pocetno_rjesenje, marketi, flota, matrica_udaljenosti, matrica_vremena, dc_otvaranje, dc_zatvaranje, max_iteracija=200, broj_susjeda=30, tabu_trajanje=10)
+
+print("Pocetni trosak:", round(pocetni_trosak, 2), "KM")
+print("Najbolji trosak:", round(najbolji_trosak, 2), "KM")
+
+print("Broj izvrsenih iteracija:", len(historija_trenutnog) - 1)
+
+print("Pocetni broj vozila:", len(pocetno_rjesenje))
+print("Konacni broj vozila:", len(najbolje))
+
+print("Dopustivost najboljeg rjesenja:", dopustivo_rjesenje(najbolje, marketi, flota, matrica_vremena, dc_otvaranje, dc_zatvaranje))
+#najbolje pronadjeno rjesenje
+print("\nNAJBOLJE RJESENJE:")
+for vozilo in najbolje:
+    print(vozilo)
+
+
+#TEST SIMULIRANOG TALJENJA!!
+print("\nSIMULIRANO TALJENJE")
+
+random.seed(42)
+
+najbolje_sa, najbolji_trosak_sa, historija_trenutnog_sa, historija_najboljeg_sa, historija_temperature = simulirano_taljenje( pocetno_rjesenje, marketi, flota, matrica_udaljenosti, matrica_vremena, dc_otvaranje, dc_zatvaranje, max_iteracija=2000, pocetna_temperatura=100, faktor_hladjenja=0.997, min_temperatura=0.1)
+
+#rezultati simuliranog taljenja
+print("Najbolji trosak:", round(najbolji_trosak_sa, 2), "KM")
+print("Broj izvrsenih iteracija:", len(historija_trenutnog_sa) - 1)
+print("Konacni broj vozila:", len(najbolje_sa))
+print("Konacna temperatura:", round(historija_temperature[-1], 4))
+
+print("Usteda:", round(pocetni_trosak - najbolji_trosak_sa, 2), "KM")
+
+print("Poboljsanje:", round(
+    (pocetni_trosak - najbolji_trosak_sa) / pocetni_trosak * 100, 2
+), "%")
+
+print("Dopustivost najboljeg rjesenja:", dopustivo_rjesenje(
+    najbolje_sa, marketi, flota, matrica_vremena,
+    dc_otvaranje, dc_zatvaranje
+))
+
+print("\nNAJBOLJE RJESENJE - SIMULIRANO KALJENJE:")
+
+for vozilo in najbolje_sa:
+    print(vozilo)
+
+
+#krajnji rezultati
+print("\nPREGLED REZULTATA")
+print("Pocetni trosak:", round(pocetni_trosak, 2), "KM")
+print("Tabu Search:", round(najbolji_trosak, 2), "KM")
+print("Simulated Annealing:", round(najbolji_trosak_sa, 2), "KM")
