@@ -4,10 +4,17 @@ import math
 from model import ukupni_trosak
 from okolina import generisi_susjeda
 
-def simulirano_taljenje(pocetno_rjesenje, marketi, flota, matrica_udaljenosti, matrica_vremena, dc_otvaranje, dc_zatvaranje, max_iteracija=2000, pocetna_temperatura=100, faktor_hladjenja=0.997, min_temperatura=0.1):
+def simulirano_taljenje(pocetno_rjesenje, marketi, flota, matrica_udaljenosti, matrica_vremena, dc_otvaranje, dc_zatvaranje, max_iteracija=2000, pocetna_temperatura=100, faktor_hladjenja=0.997, min_temperatura=0.1, max_evaluacija=2001):
+    #provjera budzeta evaluacija
+    if(max_evaluacija < 1):
+        raise ValueError("budzet mora dozvoliti bar jednu evaluaciju")
+
+
     #trenutno rjesenje i njegov trosak
     trenutno = copy.deepcopy(pocetno_rjesenje)
     trenutni_trosak = ukupni_trosak(trenutno, flota, matrica_udaljenosti)
+    #brojac evaluacija fje cilja
+    broj_evaluacija = 1
 
     #najbolje do sada pronadjeno rjesenje
     najbolje = copy.deepcopy(trenutno)
@@ -25,6 +32,10 @@ def simulirano_taljenje(pocetno_rjesenje, marketi, flota, matrica_udaljenosti, m
         if(temperatura <= min_temperatura):
             break
 
+        #provjera budzeta evaluacija
+        if(broj_evaluacija >= max_evaluacija):
+            break
+
         #generisanje jednog dopustivog susjeda
         susjed = generisi_susjeda(trenutno, marketi, flota, matrica_vremena, dc_otvaranje, dc_zatvaranje)
         if(susjed is None):
@@ -33,6 +44,8 @@ def simulirano_taljenje(pocetno_rjesenje, marketi, flota, matrica_udaljenosti, m
         #racunanje razlike u troskovima
         trosak_susjeda = ukupni_trosak(susjed, flota, matrica_udaljenosti)
         delta = trosak_susjeda - trenutni_trosak
+
+        broj_evaluacija += 1
 
         #odluka prihvatanja susjeda
         if(delta <= 0):
@@ -56,4 +69,4 @@ def simulirano_taljenje(pocetno_rjesenje, marketi, flota, matrica_udaljenosti, m
         historija_najboljeg.append(najbolji_trosak)
         historija_temperature.append(temperatura)
 
-    return najbolje, najbolji_trosak, historija_trenutnog, historija_najboljeg, historija_temperature
+    return najbolje, najbolji_trosak, historija_trenutnog, historija_najboljeg, historija_temperature, broj_evaluacija

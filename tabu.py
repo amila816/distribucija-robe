@@ -16,10 +16,17 @@ def sazeto_rjesenje(rjesenje):
     return tuple(sazeto)
 
 
-def tabu_search(pocetno_rjesenje, marketi, flota, matrica_udaljenosti, matrica_vremena, dc_otvaranje, dc_zatvaranje, max_iteracija=200, broj_susjeda=30, tabu_trajanje=10):
+def tabu_search(pocetno_rjesenje, marketi, flota, matrica_udaljenosti, matrica_vremena, dc_otvaranje, dc_zatvaranje, max_iteracija=200, broj_susjeda=30, tabu_trajanje=10, max_evaluacija=2001):
+    if(max_evaluacija < 1):
+        raise ValueError("budzet mora dozvoliti najmanje jednu evaluaciju")
+
+
     #trenutno rjesenje i njegov trosak
     trenutno = copy.deepcopy(pocetno_rjesenje)
     trenutni_trosak = ukupni_trosak(trenutno, flota, matrica_udaljenosti)
+    #brojac evaluacija fje cilja
+    broj_evaluacija = 1
+    
 
     #najbolje do sad pronadjeno rjesenje
     najbolje = copy.deepcopy(trenutno)
@@ -35,8 +42,16 @@ def tabu_search(pocetno_rjesenje, marketi, flota, matrica_udaljenosti, matrica_v
 
 
     for i in range(max_iteracija):
+        #provjera budzeta evaluacija
+        if(broj_evaluacija >= max_evaluacija):
+            break
+
+        #odredjivanje broja susjeda prema preostalom budzetu
+        preostalo = max_evaluacija - broj_evaluacija
+        velicina_okoline = min(broj_susjeda, preostalo)
+
         #generisanje okoline trenutnog rjesenja
-        okolina = generisi_okolinu(trenutno, marketi, flota, matrica_vremena, dc_otvaranje, dc_zatvaranje, broj_susjeda)
+        okolina = generisi_okolinu(trenutno, marketi, flota, matrica_vremena, dc_otvaranje, dc_zatvaranje, velicina_okoline)
         if(len(okolina) == 0):
             break
 
@@ -52,6 +67,9 @@ def tabu_search(pocetno_rjesenje, marketi, flota, matrica_udaljenosti, matrica_v
 
             #racunamo trosak susjeda
             trosak_susjeda = ukupni_trosak(susjed, flota, matrica_udaljenosti)
+
+            #povecanje broja evaluacija
+            broj_evaluacija += 1
 
             #provjera tabu
             if(sazeto_rjesenje(susjed) in tabu_lista):
@@ -85,4 +103,4 @@ def tabu_search(pocetno_rjesenje, marketi, flota, matrica_udaljenosti, matrica_v
         historija_trenutnog.append(trenutni_trosak)
         historija_najboljeg.append(najbolji_trosak)
 
-    return najbolje, najbolji_trosak, historija_trenutnog, historija_najboljeg
+    return najbolje, najbolji_trosak, historija_trenutnog, historija_najboljeg, broj_evaluacija

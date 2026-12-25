@@ -1,6 +1,5 @@
 #obrada, ciscenje podataka, uklanjanje duplikata...
 #lokacije su sa official konzum stranice ali nisu 100%tacne
-#mozda mogu kasnije rucno ih provjerit i ajustat koordinate da budu tacnije, mada mogu se ogradit i time da je stranica official lol
 
 import json
 
