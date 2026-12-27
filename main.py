@@ -1,15 +1,17 @@
-import json
+
 import random
-from instance import (marketi, flota, matrica_udaljenosti, matrica_vremena, dc_otvaranje, dc_zatvaranje)
+from instance import ucitaj_instancu
 from model import ukupni_trosak, dopustivo_rjesenje
 from tabu import tabu_search
 from simulirano_taljenje import simulirano_taljenje
 import time
 
 
-#ucitavanje pocetnog rjesenja
-with open("podaci/pocetno_rjesenje_mala.json", "r", encoding="utf-8") as fajl:
-    pocetno_rjesenje = json.load(fajl)
+#odabir instance
+velicina = "velika"
+
+#ucitavanje podataka odabrane instance
+lokacije, marketi, flota, matrica_udaljenosti, matrica_vremena, dc_otvaranje, dc_zatvaranje, pocetno_rjesenje = ucitaj_instancu(velicina)
 
 #trosak pocetnog rjesenja
 pocetni_trosak = ukupni_trosak(
@@ -91,3 +93,7 @@ print("\nPREGLED REZULTATA")
 print("Pocetni trosak:", round(pocetni_trosak, 2), "KM")
 print("Tabu Search:", round(najbolji_trosak, 2), "KM")
 print("Simulated Annealing:", round(najbolji_trosak_sa, 2), "KM")
+
+
+print("Usteda:", round(pocetni_trosak - najbolji_trosak, 2), "KM")
+print("Poboljsanje:", round((pocetni_trosak - najbolji_trosak) / pocetni_trosak * 100, 4), "%")

@@ -1,0 +1,26 @@
+[
+    {
+        "tip": 1,
+        "naziv": "Kombi",
+        "kapacitet": 1000,
+        "fiksni_trosak": 60,
+        "trosak_po_km": 0.55,
+        "broj": 27
+    },
+    {
+        "tip": 2,
+        "naziv": "Manji kamion",
+        "kapacitet": 3500,
+        "fiksni_trosak": 100,
+        "trosak_po_km": 0.9,
+        "broj": 32
+    },
+    {
+        "tip": 3,
+        "naziv": "Veliki kamion",
+        "kapacitet": 10000,
+        "fiksni_trosak": 160,
+        "trosak_po_km": 1.4,
+        "broj": 30
+    }
+]

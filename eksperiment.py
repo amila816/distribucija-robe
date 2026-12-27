@@ -1,12 +1,17 @@
-import json
 import random, time, statistics, csv
-from instance import (marketi, flota, matrica_udaljenosti, matrica_vremena, dc_otvaranje, dc_zatvaranje)
+from instance import ucitaj_instancu
 from model import ukupni_trosak, dopustivo_rjesenje
 from tabu import tabu_search
 from simulirano_taljenje import simulirano_taljenje
 
-with open("podaci/pocetno_rjesenje_mala.json", "r", encoding="utf-8") as fajl:
-    pocetno_rjesenje = json.load(fajl)
+
+#odabir instance
+velicina = "velika"
+
+#ucitavanje podataka odabrane instance
+lokacije, marketi, flota, matrica_udaljenosti, matrica_vremena, dc_otvaranje, dc_zatvaranje, pocetno_rjesenje = ucitaj_instancu(velicina)
+
+
 
 
 pocetni_trosak = ukupni_trosak(pocetno_rjesenje, flota, matrica_udaljenosti)
@@ -141,7 +146,7 @@ def statistika(rezultati_algoritma):
     print("Prosjecni trosak:", round(prosjecni, 2), "KM")
     print("Standardna devijacija:", round(devijacija, 2), "KM")
     print("Prosjecno vrijeme:", round(prosjecno_vrijeme, 4), "s")
-    print("Prosjecno poboljsanje:", round(poboljsanje, 2), "%")
+    print("Prosjecno poboljsanje:", round(poboljsanje, 4), "%")
     print("Minimalan broj evaluacija:", min(evaluacije))
     print("Maksimalan broj evaluacija:", max(evaluacije))
     print("Sva rjesenja dopustiva:", sva_dopustiva)
@@ -169,12 +174,12 @@ kolone = [
     "dopustivo"
 ]
 
-with open("rezultati/eksperimenti_mala.csv", "w", encoding="utf-8", newline="") as fajl:
+with open(f"rezultati/eksperimenti_{velicina}.csv", "w", encoding="utf-8", newline="") as fajl:
 
-    pisac = csv.DictWriter(fajl, fieldnames=kolone)
+    pisanje = csv.DictWriter(fajl, fieldnames=kolone)
 
-    pisac.writeheader()
+    pisanje.writeheader()
 
-    pisac.writerows(rezultati)
+    pisanje.writerows(rezultati)
 
 print("\nRezultati eksperimenata uspjesno sacuvani.")

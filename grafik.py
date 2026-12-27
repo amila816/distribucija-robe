@@ -5,8 +5,9 @@ import matplotlib.pyplot as plt
 # Ucitavanje rezultata eksperimenata
 rezultati_ts = []
 rezultati_sa = []
+velicina = "velika"
 
-with open("rezultati/eksperimenti_mala.csv", "r", encoding="utf-8") as fajl:
+with open(f"rezultati/eksperimenti_{velicina}.csv", "r", encoding="utf-8") as fajl:
     citac = csv.DictReader(fajl)
 
     for rezultat in citac:
@@ -39,7 +40,7 @@ for rezultat in rezultati_sa:
     vremena_sa.append(rezultat["vrijeme"])
 
 
-# GRAFIK 1 - Poredjenje troskova po seedovima
+#PRVI GRAFIK-poredjenje troskova po seedovima
 
 plt.figure(figsize=(10, 5))
 
@@ -48,18 +49,18 @@ plt.plot(seedovi_sa, troskovi_sa, marker="o", label="Simulated Annealing")
 
 plt.xlabel("Seed")
 plt.ylabel("Najbolji pronadjeni trosak (KM)")
-plt.title("Poredjenje troskova po seedovima - mala instanca")
+plt.title(f"Poredjenje troskova po seedovima - {velicina} instanca")
 
 plt.xticks(seedovi_ts)
 plt.legend()
 plt.grid(alpha=0.3)
 plt.tight_layout()
 
-plt.savefig("rezultati/troskovi_po_seedovima.png", dpi=300)
+plt.savefig(f"rezultati/troskovi_po_seedovima_{velicina}.png", dpi=300)
 plt.close()
 
 
-# GRAFIK 2 - Poredjenje statistickih pokazatelja troska
+#DRUGI GRAFIK-poredjenje statistickih pokazatelja troska
 
 statistika_ts = [
     min(troskovi_ts),
@@ -94,16 +95,16 @@ plt.bar(
 
 plt.xticks(pozicije, ["Najbolji", "Prosjecni", "Najgori"])
 plt.ylabel("Trosak (KM)")
-plt.title("Poredjenje statistickih pokazatelja - mala instanca")
+plt.title(f"Poredjenje statistickih pokazatelja troska - {velicina} instanca")
 
 plt.legend()
 plt.tight_layout()
 
-plt.savefig("rezultati/statistika_troskova.png", dpi=300)
+plt.savefig(f"rezultati/statistika_troskova_{velicina}.png", dpi=300)
 plt.close()
 
 
-# GRAFIK 3 - Poredjenje prosjecnog vremena izvrsavanja
+#TRECI GRAFIK-pporedjenje prosjecnog vremena izvrsavanja
 
 prosjecno_vrijeme_ts = statistics.mean(vremena_ts)
 prosjecno_vrijeme_sa = statistics.mean(vremena_sa)
@@ -117,11 +118,11 @@ plt.bar(
 )
 
 plt.ylabel("Prosjecno vrijeme (s)")
-plt.title("Poredjenje vremena izvrsavanja - mala instanca")
+plt.title(f"Poredjenje prosjecnog vremena izvrsavanja - {velicina} instanca")
 
 plt.tight_layout()
 
-plt.savefig("rezultati/vrijeme_izvrsavanja.png", dpi=300)
+plt.savefig(f"rezultati/vrijeme_izvrsavanja_{velicina}.png", dpi=300)
 plt.close()
 
 print("Svi grafikoni uspjesno kreirani.")

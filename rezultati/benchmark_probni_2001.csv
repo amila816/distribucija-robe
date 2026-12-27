@@ -1,0 +1,13 @@
+instanca,algoritam,seed,evaluacije,pocetni_broj_vozila,broj_vozila,pocetna_udaljenost,udaljenost,pocetni_trosak,trosak,vrijeme,dopustivo
+C101,Tabu Search,42,2001,12,12,999.47,999.47,,,2.8644,True
+C101,Simulated Annealing,42,2001,12,12,999.47,999.47,,,2.3174,True
+C201,Tabu Search,42,2001,3,3,704.25,704.25,,,3.007,True
+C201,Simulated Annealing,42,2001,3,3,704.25,693.27,,,2.3485,True
+R101,Tabu Search,42,2001,23,23,2019.42,1997.37,,,3.2922,True
+R101,Simulated Annealing,42,2001,23,23,2019.42,2014.07,,,2.4712,True
+RC202,Tabu Search,42,2001,5,5,1998.26,1897.73,,,2.0619,True
+RC202,Simulated Annealing,42,2001,5,5,1998.26,1998.26,,,1.7351,True
+R101A,Tabu Search,42,2001,23,24,2019.42,2151.96,13519.42,5371.96,2.7243,True
+R101A,Simulated Annealing,42,2001,23,30,2019.42,2375.78,13519.42,5465.78,2.2875,True
+C201A,Tabu Search,42,2001,3,4,704.25,1071.93,8804.25,7471.93,2.4884,True
+C201A,Simulated Annealing,42,2001,3,3,704.25,707.37,8804.25,7407.37,2.2285,True

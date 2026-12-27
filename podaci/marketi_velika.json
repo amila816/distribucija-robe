@@ -1,0 +1,1969 @@
+[
+    {
+        "id": 1,
+        "kolicina": 1700,
+        "prozor_od": 580,
+        "prozor_do": 688,
+        "istovar": 27,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 2,
+        "kolicina": 600,
+        "prozor_od": 448,
+        "prozor_do": 579,
+        "istovar": 16,
+        "dozvoljena_vozila": [
+            1
+        ]
+    },
+    {
+        "id": 3,
+        "kolicina": 1200,
+        "prozor_od": 456,
+        "prozor_do": 651,
+        "istovar": 22,
+        "dozvoljena_vozila": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 4,
+        "kolicina": 300,
+        "prozor_od": 481,
+        "prozor_do": 745,
+        "istovar": 13,
+        "dozvoljena_vozila": [
+            1
+        ]
+    },
+    {
+        "id": 5,
+        "kolicina": 5700,
+        "prozor_od": 465,
+        "prozor_do": 658,
+        "istovar": 67,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 6,
+        "kolicina": 1500,
+        "prozor_od": 893,
+        "prozor_do": 1111,
+        "istovar": 25,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 7,
+        "kolicina": 3700,
+        "prozor_od": 523,
+        "prozor_do": 675,
+        "istovar": 47,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 8,
+        "kolicina": 200,
+        "prozor_od": 560,
+        "prozor_do": 718,
+        "istovar": 12,
+        "dozvoljena_vozila": [
+            1
+        ]
+    },
+    {
+        "id": 9,
+        "kolicina": 500,
+        "prozor_od": 353,
+        "prozor_do": 502,
+        "istovar": 15,
+        "dozvoljena_vozila": [
+            1
+        ]
+    },
+    {
+        "id": 10,
+        "kolicina": 2100,
+        "prozor_od": 362,
+        "prozor_do": 540,
+        "istovar": 31,
+        "dozvoljena_vozila": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 11,
+        "kolicina": 1100,
+        "prozor_od": 325,
+        "prozor_do": 522,
+        "istovar": 21,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 12,
+        "kolicina": 2200,
+        "prozor_od": 382,
+        "prozor_do": 584,
+        "istovar": 32,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 13,
+        "kolicina": 5100,
+        "prozor_od": 386,
+        "prozor_do": 492,
+        "istovar": 61,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 14,
+        "kolicina": 4400,
+        "prozor_od": 424,
+        "prozor_do": 604,
+        "istovar": 54,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 15,
+        "kolicina": 1200,
+        "prozor_od": 300,
+        "prozor_do": 504,
+        "istovar": 22,
+        "dozvoljena_vozila": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 16,
+        "kolicina": 4700,
+        "prozor_od": 314,
+        "prozor_do": 490,
+        "istovar": 57,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 17,
+        "kolicina": 3000,
+        "prozor_od": 300,
+        "prozor_do": 456,
+        "istovar": 40,
+        "dozvoljena_vozila": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 18,
+        "kolicina": 400,
+        "prozor_od": 300,
+        "prozor_do": 482,
+        "istovar": 14,
+        "dozvoljena_vozila": [
+            1
+        ]
+    },
+    {
+        "id": 19,
+        "kolicina": 3700,
+        "prozor_od": 300,
+        "prozor_do": 455,
+        "istovar": 47,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 20,
+        "kolicina": 1300,
+        "prozor_od": 300,
+        "prozor_do": 431,
+        "istovar": 23,
+        "dozvoljena_vozila": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 21,
+        "kolicina": 500,
+        "prozor_od": 300,
+        "prozor_do": 393,
+        "istovar": 15,
+        "dozvoljena_vozila": [
+            1
+        ]
+    },
+    {
+        "id": 22,
+        "kolicina": 3100,
+        "prozor_od": 300,
+        "prozor_do": 432,
+        "istovar": 41,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 23,
+        "kolicina": 300,
+        "prozor_od": 300,
+        "prozor_do": 421,
+        "istovar": 13,
+        "dozvoljena_vozila": [
+            1
+        ]
+    },
+    {
+        "id": 24,
+        "kolicina": 800,
+        "prozor_od": 300,
+        "prozor_do": 459,
+        "istovar": 18,
+        "dozvoljena_vozila": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 25,
+        "kolicina": 1600,
+        "prozor_od": 300,
+        "prozor_do": 432,
+        "istovar": 26,
+        "dozvoljena_vozila": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 26,
+        "kolicina": 2600,
+        "prozor_od": 300,
+        "prozor_do": 453,
+        "istovar": 36,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 27,
+        "kolicina": 900,
+        "prozor_od": 368,
+        "prozor_do": 528,
+        "istovar": 19,
+        "dozvoljena_vozila": [
+            1
+        ]
+    },
+    {
+        "id": 28,
+        "kolicina": 1700,
+        "prozor_od": 365,
+        "prozor_do": 607,
+        "istovar": 27,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 29,
+        "kolicina": 700,
+        "prozor_od": 403,
+        "prozor_do": 592,
+        "istovar": 17,
+        "dozvoljena_vozila": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 30,
+        "kolicina": 2800,
+        "prozor_od": 300,
+        "prozor_do": 457,
+        "istovar": 38,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 31,
+        "kolicina": 4900,
+        "prozor_od": 300,
+        "prozor_do": 458,
+        "istovar": 59,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 32,
+        "kolicina": 2300,
+        "prozor_od": 300,
+        "prozor_do": 462,
+        "istovar": 33,
+        "dozvoljena_vozila": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 33,
+        "kolicina": 2700,
+        "prozor_od": 300,
+        "prozor_do": 377,
+        "istovar": 37,
+        "dozvoljena_vozila": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 34,
+        "kolicina": 200,
+        "prozor_od": 300,
+        "prozor_do": 427,
+        "istovar": 12,
+        "dozvoljena_vozila": [
+            1
+        ]
+    },
+    {
+        "id": 35,
+        "kolicina": 2400,
+        "prozor_od": 300,
+        "prozor_do": 420,
+        "istovar": 34,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 36,
+        "kolicina": 2800,
+        "prozor_od": 315,
+        "prozor_do": 450,
+        "istovar": 38,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 37,
+        "kolicina": 500,
+        "prozor_od": 300,
+        "prozor_do": 477,
+        "istovar": 15,
+        "dozvoljena_vozila": [
+            1
+        ]
+    },
+    {
+        "id": 38,
+        "kolicina": 800,
+        "prozor_od": 300,
+        "prozor_do": 466,
+        "istovar": 18,
+        "dozvoljena_vozila": [
+            1
+        ]
+    },
+    {
+        "id": 39,
+        "kolicina": 1900,
+        "prozor_od": 300,
+        "prozor_do": 453,
+        "istovar": 29,
+        "dozvoljena_vozila": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 40,
+        "kolicina": 3300,
+        "prozor_od": 300,
+        "prozor_do": 477,
+        "istovar": 43,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 41,
+        "kolicina": 1600,
+        "prozor_od": 300,
+        "prozor_do": 383,
+        "istovar": 26,
+        "dozvoljena_vozila": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 42,
+        "kolicina": 1100,
+        "prozor_od": 300,
+        "prozor_do": 430,
+        "istovar": 21,
+        "dozvoljena_vozila": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 43,
+        "kolicina": 2700,
+        "prozor_od": 351,
+        "prozor_do": 477,
+        "istovar": 37,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 44,
+        "kolicina": 5300,
+        "prozor_od": 300,
+        "prozor_do": 416,
+        "istovar": 63,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 45,
+        "kolicina": 1400,
+        "prozor_od": 300,
+        "prozor_do": 509,
+        "istovar": 24,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 46,
+        "kolicina": 5000,
+        "prozor_od": 300,
+        "prozor_do": 432,
+        "istovar": 60,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 47,
+        "kolicina": 2200,
+        "prozor_od": 300,
+        "prozor_do": 489,
+        "istovar": 32,
+        "dozvoljena_vozila": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 48,
+        "kolicina": 2500,
+        "prozor_od": 300,
+        "prozor_do": 479,
+        "istovar": 35,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 49,
+        "kolicina": 1900,
+        "prozor_od": 300,
+        "prozor_do": 485,
+        "istovar": 29,
+        "dozvoljena_vozila": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 50,
+        "kolicina": 1300,
+        "prozor_od": 300,
+        "prozor_do": 519,
+        "istovar": 23,
+        "dozvoljena_vozila": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 51,
+        "kolicina": 5400,
+        "prozor_od": 548,
+        "prozor_do": 720,
+        "istovar": 64,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 52,
+        "kolicina": 2400,
+        "prozor_od": 729,
+        "prozor_do": 871,
+        "istovar": 34,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 53,
+        "kolicina": 3000,
+        "prozor_od": 471,
+        "prozor_do": 724,
+        "istovar": 40,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 54,
+        "kolicina": 5900,
+        "prozor_od": 538,
+        "prozor_do": 791,
+        "istovar": 69,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 55,
+        "kolicina": 500,
+        "prozor_od": 668,
+        "prozor_do": 872,
+        "istovar": 15,
+        "dozvoljena_vozila": [
+            1
+        ]
+    },
+    {
+        "id": 56,
+        "kolicina": 700,
+        "prozor_od": 469,
+        "prozor_do": 618,
+        "istovar": 17,
+        "dozvoljena_vozila": [
+            1
+        ]
+    },
+    {
+        "id": 57,
+        "kolicina": 1300,
+        "prozor_od": 476,
+        "prozor_do": 614,
+        "istovar": 23,
+        "dozvoljena_vozila": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 58,
+        "kolicina": 500,
+        "prozor_od": 441,
+        "prozor_do": 547,
+        "istovar": 15,
+        "dozvoljena_vozila": [
+            1
+        ]
+    },
+    {
+        "id": 59,
+        "kolicina": 5500,
+        "prozor_od": 590,
+        "prozor_do": 791,
+        "istovar": 65,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 60,
+        "kolicina": 1100,
+        "prozor_od": 347,
+        "prozor_do": 512,
+        "istovar": 21,
+        "dozvoljena_vozila": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 61,
+        "kolicina": 4100,
+        "prozor_od": 582,
+        "prozor_do": 739,
+        "istovar": 51,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 62,
+        "kolicina": 2500,
+        "prozor_od": 557,
+        "prozor_do": 796,
+        "istovar": 35,
+        "dozvoljena_vozila": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 63,
+        "kolicina": 1900,
+        "prozor_od": 654,
+        "prozor_do": 812,
+        "istovar": 29,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 64,
+        "kolicina": 900,
+        "prozor_od": 570,
+        "prozor_do": 785,
+        "istovar": 19,
+        "dozvoljena_vozila": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 65,
+        "kolicina": 2800,
+        "prozor_od": 369,
+        "prozor_do": 594,
+        "istovar": 38,
+        "dozvoljena_vozila": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 66,
+        "kolicina": 4400,
+        "prozor_od": 446,
+        "prozor_do": 611,
+        "istovar": 54,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 67,
+        "kolicina": 2800,
+        "prozor_od": 340,
+        "prozor_do": 520,
+        "istovar": 38,
+        "dozvoljena_vozila": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 68,
+        "kolicina": 3700,
+        "prozor_od": 516,
+        "prozor_do": 702,
+        "istovar": 47,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 69,
+        "kolicina": 3500,
+        "prozor_od": 362,
+        "prozor_do": 506,
+        "istovar": 45,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 70,
+        "kolicina": 1200,
+        "prozor_od": 433,
+        "prozor_do": 618,
+        "istovar": 22,
+        "dozvoljena_vozila": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 71,
+        "kolicina": 900,
+        "prozor_od": 426,
+        "prozor_do": 582,
+        "istovar": 19,
+        "dozvoljena_vozila": [
+            1
+        ]
+    },
+    {
+        "id": 72,
+        "kolicina": 200,
+        "prozor_od": 909,
+        "prozor_do": 1081,
+        "istovar": 12,
+        "dozvoljena_vozila": [
+            1
+        ]
+    },
+    {
+        "id": 73,
+        "kolicina": 400,
+        "prozor_od": 537,
+        "prozor_do": 689,
+        "istovar": 14,
+        "dozvoljena_vozila": [
+            1
+        ]
+    },
+    {
+        "id": 74,
+        "kolicina": 2000,
+        "prozor_od": 472,
+        "prozor_do": 645,
+        "istovar": 30,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 75,
+        "kolicina": 3700,
+        "prozor_od": 300,
+        "prozor_do": 470,
+        "istovar": 47,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 76,
+        "kolicina": 1400,
+        "prozor_od": 590,
+        "prozor_do": 765,
+        "istovar": 24,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 77,
+        "kolicina": 1700,
+        "prozor_od": 300,
+        "prozor_do": 407,
+        "istovar": 27,
+        "dozvoljena_vozila": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 78,
+        "kolicina": 3900,
+        "prozor_od": 419,
+        "prozor_do": 631,
+        "istovar": 49,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 79,
+        "kolicina": 2600,
+        "prozor_od": 360,
+        "prozor_do": 530,
+        "istovar": 36,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 80,
+        "kolicina": 1000,
+        "prozor_od": 360,
+        "prozor_do": 465,
+        "istovar": 20,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 81,
+        "kolicina": 5600,
+        "prozor_od": 341,
+        "prozor_do": 516,
+        "istovar": 66,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 82,
+        "kolicina": 600,
+        "prozor_od": 363,
+        "prozor_do": 581,
+        "istovar": 16,
+        "dozvoljena_vozila": [
+            1
+        ]
+    },
+    {
+        "id": 83,
+        "kolicina": 5100,
+        "prozor_od": 325,
+        "prozor_do": 508,
+        "istovar": 61,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 84,
+        "kolicina": 800,
+        "prozor_od": 357,
+        "prozor_do": 571,
+        "istovar": 18,
+        "dozvoljena_vozila": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 85,
+        "kolicina": 1800,
+        "prozor_od": 300,
+        "prozor_do": 471,
+        "istovar": 28,
+        "dozvoljena_vozila": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 86,
+        "kolicina": 1900,
+        "prozor_od": 300,
+        "prozor_do": 495,
+        "istovar": 29,
+        "dozvoljena_vozila": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 87,
+        "kolicina": 600,
+        "prozor_od": 360,
+        "prozor_do": 567,
+        "istovar": 16,
+        "dozvoljena_vozila": [
+            1
+        ]
+    },
+    {
+        "id": 88,
+        "kolicina": 5800,
+        "prozor_od": 353,
+        "prozor_do": 588,
+        "istovar": 68,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 89,
+        "kolicina": 2100,
+        "prozor_od": 317,
+        "prozor_do": 560,
+        "istovar": 31,
+        "dozvoljena_vozila": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 90,
+        "kolicina": 600,
+        "prozor_od": 370,
+        "prozor_do": 600,
+        "istovar": 16,
+        "dozvoljena_vozila": [
+            1
+        ]
+    },
+    {
+        "id": 91,
+        "kolicina": 4200,
+        "prozor_od": 505,
+        "prozor_do": 690,
+        "istovar": 52,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 92,
+        "kolicina": 2200,
+        "prozor_od": 532,
+        "prozor_do": 764,
+        "istovar": 32,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 93,
+        "kolicina": 700,
+        "prozor_od": 332,
+        "prozor_do": 461,
+        "istovar": 17,
+        "dozvoljena_vozila": [
+            1
+        ]
+    },
+    {
+        "id": 94,
+        "kolicina": 2000,
+        "prozor_od": 957,
+        "prozor_do": 1113,
+        "istovar": 30,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 95,
+        "kolicina": 5900,
+        "prozor_od": 366,
+        "prozor_do": 603,
+        "istovar": 69,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 96,
+        "kolicina": 1000,
+        "prozor_od": 448,
+        "prozor_do": 660,
+        "istovar": 20,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 97,
+        "kolicina": 3000,
+        "prozor_od": 369,
+        "prozor_do": 480,
+        "istovar": 40,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 98,
+        "kolicina": 1100,
+        "prozor_od": 391,
+        "prozor_do": 632,
+        "istovar": 21,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 99,
+        "kolicina": 700,
+        "prozor_od": 367,
+        "prozor_do": 582,
+        "istovar": 17,
+        "dozvoljena_vozila": [
+            1
+        ]
+    },
+    {
+        "id": 100,
+        "kolicina": 1200,
+        "prozor_od": 380,
+        "prozor_do": 526,
+        "istovar": 22,
+        "dozvoljena_vozila": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 101,
+        "kolicina": 500,
+        "prozor_od": 376,
+        "prozor_do": 583,
+        "istovar": 15,
+        "dozvoljena_vozila": [
+            1
+        ]
+    },
+    {
+        "id": 102,
+        "kolicina": 1500,
+        "prozor_od": 449,
+        "prozor_do": 554,
+        "istovar": 25,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 103,
+        "kolicina": 900,
+        "prozor_od": 375,
+        "prozor_do": 563,
+        "istovar": 19,
+        "dozvoljena_vozila": [
+            1
+        ]
+    },
+    {
+        "id": 104,
+        "kolicina": 400,
+        "prozor_od": 531,
+        "prozor_do": 684,
+        "istovar": 14,
+        "dozvoljena_vozila": [
+            1
+        ]
+    },
+    {
+        "id": 105,
+        "kolicina": 900,
+        "prozor_od": 363,
+        "prozor_do": 588,
+        "istovar": 19,
+        "dozvoljena_vozila": [
+            1
+        ]
+    },
+    {
+        "id": 106,
+        "kolicina": 2000,
+        "prozor_od": 549,
+        "prozor_do": 719,
+        "istovar": 30,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 107,
+        "kolicina": 2100,
+        "prozor_od": 416,
+        "prozor_do": 556,
+        "istovar": 31,
+        "dozvoljena_vozila": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 108,
+        "kolicina": 3700,
+        "prozor_od": 831,
+        "prozor_do": 1011,
+        "istovar": 47,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 109,
+        "kolicina": 2200,
+        "prozor_od": 300,
+        "prozor_do": 423,
+        "istovar": 32,
+        "dozvoljena_vozila": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 110,
+        "kolicina": 5600,
+        "prozor_od": 416,
+        "prozor_do": 548,
+        "istovar": 66,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 111,
+        "kolicina": 2200,
+        "prozor_od": 378,
+        "prozor_do": 588,
+        "istovar": 32,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 112,
+        "kolicina": 2900,
+        "prozor_od": 392,
+        "prozor_do": 602,
+        "istovar": 39,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 113,
+        "kolicina": 2600,
+        "prozor_od": 434,
+        "prozor_do": 636,
+        "istovar": 36,
+        "dozvoljena_vozila": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 114,
+        "kolicina": 3300,
+        "prozor_od": 482,
+        "prozor_do": 689,
+        "istovar": 43,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 115,
+        "kolicina": 4300,
+        "prozor_od": 421,
+        "prozor_do": 647,
+        "istovar": 53,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 116,
+        "kolicina": 1700,
+        "prozor_od": 508,
+        "prozor_do": 660,
+        "istovar": 27,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 117,
+        "kolicina": 1200,
+        "prozor_od": 598,
+        "prozor_do": 799,
+        "istovar": 22,
+        "dozvoljena_vozila": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 118,
+        "kolicina": 700,
+        "prozor_od": 300,
+        "prozor_do": 411,
+        "istovar": 17,
+        "dozvoljena_vozila": [
+            1
+        ]
+    },
+    {
+        "id": 119,
+        "kolicina": 500,
+        "prozor_od": 377,
+        "prozor_do": 614,
+        "istovar": 15,
+        "dozvoljena_vozila": [
+            1
+        ]
+    },
+    {
+        "id": 120,
+        "kolicina": 2400,
+        "prozor_od": 390,
+        "prozor_do": 629,
+        "istovar": 34,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 121,
+        "kolicina": 300,
+        "prozor_od": 750,
+        "prozor_do": 952,
+        "istovar": 13,
+        "dozvoljena_vozila": [
+            1
+        ]
+    },
+    {
+        "id": 122,
+        "kolicina": 5000,
+        "prozor_od": 492,
+        "prozor_do": 615,
+        "istovar": 60,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 123,
+        "kolicina": 500,
+        "prozor_od": 446,
+        "prozor_do": 610,
+        "istovar": 15,
+        "dozvoljena_vozila": [
+            1
+        ]
+    },
+    {
+        "id": 124,
+        "kolicina": 200,
+        "prozor_od": 502,
+        "prozor_do": 727,
+        "istovar": 12,
+        "dozvoljena_vozila": [
+            1
+        ]
+    },
+    {
+        "id": 125,
+        "kolicina": 700,
+        "prozor_od": 683,
+        "prozor_do": 901,
+        "istovar": 17,
+        "dozvoljena_vozila": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 126,
+        "kolicina": 2500,
+        "prozor_od": 635,
+        "prozor_do": 773,
+        "istovar": 35,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 127,
+        "kolicina": 2600,
+        "prozor_od": 367,
+        "prozor_do": 516,
+        "istovar": 36,
+        "dozvoljena_vozila": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 128,
+        "kolicina": 2300,
+        "prozor_od": 773,
+        "prozor_do": 932,
+        "istovar": 33,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 129,
+        "kolicina": 1800,
+        "prozor_od": 463,
+        "prozor_do": 708,
+        "istovar": 28,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 130,
+        "kolicina": 4600,
+        "prozor_od": 464,
+        "prozor_do": 656,
+        "istovar": 56,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 131,
+        "kolicina": 4000,
+        "prozor_od": 355,
+        "prozor_do": 522,
+        "istovar": 50,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 132,
+        "kolicina": 3000,
+        "prozor_od": 428,
+        "prozor_do": 635,
+        "istovar": 40,
+        "dozvoljena_vozila": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 133,
+        "kolicina": 3600,
+        "prozor_od": 438,
+        "prozor_do": 562,
+        "istovar": 46,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 134,
+        "kolicina": 800,
+        "prozor_od": 877,
+        "prozor_do": 1075,
+        "istovar": 18,
+        "dozvoljena_vozila": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 135,
+        "kolicina": 800,
+        "prozor_od": 359,
+        "prozor_do": 593,
+        "istovar": 18,
+        "dozvoljena_vozila": [
+            1
+        ]
+    },
+    {
+        "id": 136,
+        "kolicina": 1800,
+        "prozor_od": 390,
+        "prozor_do": 597,
+        "istovar": 28,
+        "dozvoljena_vozila": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 137,
+        "kolicina": 1900,
+        "prozor_od": 388,
+        "prozor_do": 632,
+        "istovar": 29,
+        "dozvoljena_vozila": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 138,
+        "kolicina": 1300,
+        "prozor_od": 487,
+        "prozor_do": 702,
+        "istovar": 23,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 139,
+        "kolicina": 5100,
+        "prozor_od": 536,
+        "prozor_do": 639,
+        "istovar": 61,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 140,
+        "kolicina": 1600,
+        "prozor_od": 300,
+        "prozor_do": 494,
+        "istovar": 26,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 141,
+        "kolicina": 800,
+        "prozor_od": 300,
+        "prozor_do": 494,
+        "istovar": 18,
+        "dozvoljena_vozila": [
+            1
+        ]
+    },
+    {
+        "id": 142,
+        "kolicina": 3100,
+        "prozor_od": 322,
+        "prozor_do": 484,
+        "istovar": 41,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 143,
+        "kolicina": 500,
+        "prozor_od": 300,
+        "prozor_do": 389,
+        "istovar": 15,
+        "dozvoljena_vozila": [
+            1
+        ]
+    },
+    {
+        "id": 144,
+        "kolicina": 1100,
+        "prozor_od": 300,
+        "prozor_do": 521,
+        "istovar": 21,
+        "dozvoljena_vozila": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 145,
+        "kolicina": 3800,
+        "prozor_od": 588,
+        "prozor_do": 734,
+        "istovar": 48,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 146,
+        "kolicina": 800,
+        "prozor_od": 300,
+        "prozor_do": 386,
+        "istovar": 18,
+        "dozvoljena_vozila": [
+            1
+        ]
+    },
+    {
+        "id": 147,
+        "kolicina": 1300,
+        "prozor_od": 426,
+        "prozor_do": 652,
+        "istovar": 23,
+        "dozvoljena_vozila": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 148,
+        "kolicina": 2500,
+        "prozor_od": 365,
+        "prozor_do": 512,
+        "istovar": 35,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 149,
+        "kolicina": 900,
+        "prozor_od": 300,
+        "prozor_do": 441,
+        "istovar": 19,
+        "dozvoljena_vozila": [
+            1
+        ]
+    },
+    {
+        "id": 150,
+        "kolicina": 1600,
+        "prozor_od": 408,
+        "prozor_do": 526,
+        "istovar": 26,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 151,
+        "kolicina": 200,
+        "prozor_od": 300,
+        "prozor_do": 455,
+        "istovar": 12,
+        "dozvoljena_vozila": [
+            1
+        ]
+    },
+    {
+        "id": 152,
+        "kolicina": 500,
+        "prozor_od": 300,
+        "prozor_do": 406,
+        "istovar": 15,
+        "dozvoljena_vozila": [
+            1
+        ]
+    },
+    {
+        "id": 153,
+        "kolicina": 1800,
+        "prozor_od": 300,
+        "prozor_do": 453,
+        "istovar": 28,
+        "dozvoljena_vozila": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 154,
+        "kolicina": 4000,
+        "prozor_od": 311,
+        "prozor_do": 460,
+        "istovar": 50,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 155,
+        "kolicina": 1700,
+        "prozor_od": 300,
+        "prozor_do": 542,
+        "istovar": 27,
+        "dozvoljena_vozila": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 156,
+        "kolicina": 400,
+        "prozor_od": 455,
+        "prozor_do": 680,
+        "istovar": 14,
+        "dozvoljena_vozila": [
+            1
+        ]
+    },
+    {
+        "id": 157,
+        "kolicina": 500,
+        "prozor_od": 300,
+        "prozor_do": 465,
+        "istovar": 15,
+        "dozvoljena_vozila": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 158,
+        "kolicina": 1300,
+        "prozor_od": 300,
+        "prozor_do": 449,
+        "istovar": 23,
+        "dozvoljena_vozila": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 159,
+        "kolicina": 2800,
+        "prozor_od": 427,
+        "prozor_do": 588,
+        "istovar": 38,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 160,
+        "kolicina": 2700,
+        "prozor_od": 425,
+        "prozor_do": 545,
+        "istovar": 37,
+        "dozvoljena_vozila": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 161,
+        "kolicina": 6000,
+        "prozor_od": 629,
+        "prozor_do": 828,
+        "istovar": 70,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 162,
+        "kolicina": 5200,
+        "prozor_od": 320,
+        "prozor_do": 510,
+        "istovar": 62,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 163,
+        "kolicina": 4100,
+        "prozor_od": 330,
+        "prozor_do": 542,
+        "istovar": 51,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 164,
+        "kolicina": 500,
+        "prozor_od": 300,
+        "prozor_do": 402,
+        "istovar": 15,
+        "dozvoljena_vozila": [
+            1
+        ]
+    },
+    {
+        "id": 165,
+        "kolicina": 1100,
+        "prozor_od": 317,
+        "prozor_do": 472,
+        "istovar": 21,
+        "dozvoljena_vozila": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 166,
+        "kolicina": 200,
+        "prozor_od": 300,
+        "prozor_do": 403,
+        "istovar": 12,
+        "dozvoljena_vozila": [
+            1
+        ]
+    },
+    {
+        "id": 167,
+        "kolicina": 3000,
+        "prozor_od": 300,
+        "prozor_do": 486,
+        "istovar": 40,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 168,
+        "kolicina": 200,
+        "prozor_od": 300,
+        "prozor_do": 474,
+        "istovar": 12,
+        "dozvoljena_vozila": [
+            1
+        ]
+    },
+    {
+        "id": 169,
+        "kolicina": 4000,
+        "prozor_od": 330,
+        "prozor_do": 492,
+        "istovar": 50,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 170,
+        "kolicina": 4300,
+        "prozor_od": 449,
+        "prozor_do": 705,
+        "istovar": 53,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 171,
+        "kolicina": 600,
+        "prozor_od": 300,
+        "prozor_do": 462,
+        "istovar": 16,
+        "dozvoljena_vozila": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 172,
+        "kolicina": 1500,
+        "prozor_od": 356,
+        "prozor_do": 449,
+        "istovar": 25,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 173,
+        "kolicina": 700,
+        "prozor_od": 368,
+        "prozor_do": 578,
+        "istovar": 17,
+        "dozvoljena_vozila": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 174,
+        "kolicina": 1400,
+        "prozor_od": 300,
+        "prozor_do": 430,
+        "istovar": 24,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 175,
+        "kolicina": 2500,
+        "prozor_od": 369,
+        "prozor_do": 552,
+        "istovar": 35,
+        "dozvoljena_vozila": [
+            1,
+            2,
+            3
+        ]
+    }
+]

@@ -1,0 +1,42 @@
+[
+    {
+        "tip": 1,
+        "naziv": "A",
+        "kapacitet": 30,
+        "fiksni_trosak": 50,
+        "trosak_po_km": 1,
+        "broj": 100
+    },
+    {
+        "tip": 2,
+        "naziv": "B",
+        "kapacitet": 50,
+        "fiksni_trosak": 80,
+        "trosak_po_km": 1,
+        "broj": 100
+    },
+    {
+        "tip": 3,
+        "naziv": "C",
+        "kapacitet": 80,
+        "fiksni_trosak": 140,
+        "trosak_po_km": 1,
+        "broj": 100
+    },
+    {
+        "tip": 4,
+        "naziv": "D",
+        "kapacitet": 120,
+        "fiksni_trosak": 250,
+        "trosak_po_km": 1,
+        "broj": 100
+    },
+    {
+        "tip": 5,
+        "naziv": "E",
+        "kapacitet": 200,
+        "fiksni_trosak": 500,
+        "trosak_po_km": 1,
+        "broj": 100
+    }
+]

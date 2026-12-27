@@ -140,14 +140,13 @@ def promjena_vozila(rjesenje, indeks_rute, novi_tip, flota):
         koristeni_id.append(vozilo["id"])
 
 
-    #novi id
-    oznake ={1: "K", 2:"M", 3:"V"}
+    oznaka = podaci_vozila["naziv"][0]
     broj = 1
-    novi_id = oznake[novi_tip] + str(broj)
+    novi_id = oznaka + str(broj)
 
     while(novi_id in koristeni_id):
         broj += 1
-        novi_id = oznake[novi_tip] + str(broj)
+        novi_id = oznaka + str(broj)
 
     #promjena vozila
     novo_rjesenje[indeks_rute]["tip"] = novi_tip
@@ -201,13 +200,13 @@ def nova_ruta(rjesenje, indeks_rute, indeks_marketa, novi_tip, flota, dc_otvaran
         koristeni_id.append(vozilo["id"])
 
     #kreiranje jedinstvenog idja
-    oznake = {1:"K", 2:"M", 3:"V"}
+    oznaka = podaci_vozila["naziv"][0]
     broj = 1
-    novi_id = oznake[novi_tip] + str(broj)
+    novi_id = oznaka + str(broj)
 
     while(novi_id in koristeni_id):
         broj += 1
-        novi_id = oznake[novi_tip] + str(broj)
+        novi_id = oznaka + str(broj)
 
     #uklanjanje marketa iz izvorne rute
     market = novo_rjesenje[indeks_rute]["ruta"].pop(indeks_marketa)
