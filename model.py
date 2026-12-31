@@ -164,3 +164,129 @@ def dopustivo_rjesenje(rjesenje, marketi, flota, matrica_vremena, dc_otvaranje, 
 
     # Sva ogranicenja su zadovoljena
     return True
+
+
+
+#vracamo 3 liste koje sadrze detalje informacije o svakoj pojedinacnoj dostavi
+#te ukupan teret, kapacitet, povratak, polazak vozila i sl
+#generisanje rasporeda dostave i detaljna provjera ogranicenja
+#treba za aplikaciju da se prikaze ruta fino
+def raspored_dostave(rjesenje, marketi, flota, matrica_vremena, dc_otvaranje, dc_zatvaranje):
+    raspored = []
+    pregled_vozila = []
+    prekrsaji = []
+    posjeceni = []
+    koristeni_id = []
+    broj_koristenih = {}
+
+    for tip_vozila in flota:
+        broj_koristenih[tip_vozila["tip"]] = 0
+
+    for vozilo in rjesenje:
+        ruta = vozilo["ruta"]
+        tip = vozilo["tip"]
+        id_vozila = vozilo["id"]
+        trenutno_vrijeme = vozilo["polazak"]
+        ukupan_teret = 0
+
+        #provjera jedinstvenosti vozila
+        if(id_vozila in koristeni_id):
+            prekrsaji.append(f"Vozilo {id_vozila} koristi se vise puta.")
+        koristeni_id.append(id_vozila)
+        #provjera tipa vozila
+        podaci_vozila = None
+        for v in flota:
+            if(v["tip"] == tip):
+                podaci_vozila = v
+                break
+
+        if(podaci_vozila is None):
+            prekrsaji.append(f"Vozilo {id_vozila} ima nepostojeci tip.")
+            continue
+
+        broj_koristenih[tip] += 1
+        #provjera strukture rute
+        if(len(ruta) < 3 or ruta[0] != 0 or ruta[-1] != 0 or 0 in ruta[1:-1]):
+            prekrsaji.append(f"Vozilo {id_vozila} ima neispravnu rutu.")
+            continue
+
+        #provjera vremena polaska
+        if not (dc_otvaranje <= trenutno_vrijeme <= dc_zatvaranje):
+            prekrsaji.append(f"Vozilo {id_vozila} polazi izvan radnog vremena DC-a.")
+        #simulacija kretanja vozila
+        prethodna_lokacija = 0
+        ispravna_ruta = True
+        for id_marketa in ruta[1:-1]:
+            podaci_marketa = None
+            for market in marketi:
+                if(market["id"] == id_marketa):
+                    podaci_marketa = market
+                    break
+            if(podaci_marketa is None):
+                prekrsaji.append(f"Market {id_marketa} ne postoji.")
+                ispravna_ruta = False
+                break
+
+            posjeceni.append(id_marketa)
+            #provjera pristupa vozila
+            if(tip not in podaci_marketa["dozvoljena_vozila"]):
+                prekrsaji.append(f"Vozilo {id_vozila} nema pristup marketu {id_marketa}.")
+
+            #racunanje ukupnog tereta
+            ukupan_teret += podaci_marketa["kolicina"]
+            #racunanje vremena
+            dolazak = trenutno_vrijeme + matrica_vremena[prethodna_lokacija][id_marketa]
+            cekanje = max(0, podaci_marketa["prozor_od"] - dolazak)
+            pocetak_istovara = dolazak + cekanje
+            kraj_istovara = pocetak_istovara + podaci_marketa["istovar"]
+            #provjera vremenskog prozora
+            if(pocetak_istovara > podaci_marketa["prozor_do"]):
+                prekrsaji.append(f"Vozilo {id_vozila} kasni u market {id_marketa}.")
+            #cuvanje podataka o jednoj dostavi
+            raspored.append({
+                "Vozilo": id_vozila,
+                "Market": id_marketa,
+                "Kolicina": podaci_marketa["kolicina"],
+                "Prozor od": podaci_marketa["prozor_od"],
+                "Prozor do": podaci_marketa["prozor_do"],
+                "Dolazak": round(dolazak, 2),
+                "Cekanje": round(cekanje, 2),
+                "Pocetak istovara": round(pocetak_istovara, 2),
+                "Kraj istovara": round(kraj_istovara, 2)
+            })
+            trenutno_vrijeme = kraj_istovara
+            prethodna_lokacija = id_marketa
+
+        if not ispravna_ruta:
+            continue
+        #provjera kapaciteta
+        if(ukupan_teret > podaci_vozila["kapacitet"]):
+            prekrsaji.append(f"Vozilo {id_vozila} prekoracuje kapacitet.")
+        #povratak u distributivni centar
+        povratak = trenutno_vrijeme + matrica_vremena[prethodna_lokacija][0]
+        if(povratak > dc_zatvaranje):
+            prekrsaji.append(f"Vozilo {id_vozila} se prekasno vraca u DC.")
+
+        #cuvanje podataka o vozilu
+        pregled_vozila.append({
+            "Vozilo": id_vozila,
+            "Tip": tip,
+            "Broj marketa": len(ruta) - 2,
+            "Ukupan teret": ukupan_teret,
+            "Kapacitet": podaci_vozila["kapacitet"],
+            "Polazak": vozilo["polazak"],
+            "Povratak": round(povratak, 2)
+        })
+
+    #provjera broja posjeta svakom marketu
+    for market in marketi:
+        broj_posjeta = posjeceni.count(market["id"])
+        if(broj_posjeta != 1):
+            prekrsaji.append(f"Market {market['id']} posjecen je {broj_posjeta} puta.")
+
+    #provjera raspolozivosti vozila
+    for vozilo in flota:
+        if(broj_koristenih[vozilo["tip"]] > vozilo["broj"]):
+            prekrsaji.append(f"Koristi se previse vozila tipa {vozilo['tip']}.")
+
+    return raspored, pregled_vozila, prekrsaji

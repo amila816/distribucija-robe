@@ -1,0 +1,15 @@
+[theme]
+base = "light"
+primaryColor = "#2D3A47"
+backgroundColor = "#FFF7E6"
+secondaryBackgroundColor = "#F7C8D3"
+textColor = "#2D3A47"
+font = "sans serif"
+dataframeHeaderBackgroundColor = "#A8B58A"
+borderColor = "#A9B7C6"
+showWidgetBorder = true
+chartCategoricalColors = ["#B46A72", "#2D3A47", "#A8B58A", "#A9B7C6"]
+
+[theme.sidebar]
+backgroundColor = "#A9B7C6"
+secondaryBackgroundColor = "#FFF7E6"
